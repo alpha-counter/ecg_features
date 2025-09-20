@@ -1,0 +1,31 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+.conda/
+
+# Package/build artifacts
+build/
+dist/
+*.egg-info/
+
+# Logs and metadata
+*.log
+
+# Training outputs
+*.png
+*.pt
+
+# Local datasets
+wfdb_databases/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+.vscode/
